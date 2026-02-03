@@ -1,0 +1,77 @@
+{
+  "hero.title1": "SPOROSFER",
+  "hero.title2": "SPORTS AGENCY",
+  "hero.subtitle": "A sports agency providing 360° services to sports stakeholders",
+  "hero.cta": "Our Services",
+
+  "about.who.title": "Who Are We?",
+  "about.who.text": "Sporosfer Sports Agency is a sports agency that provides comprehensive 360-degree services to sports stakeholders. It offers fully personalized solutions for athletes, clubs, federations, executives, administrative staff, industry professionals, and students.",
+
+  "about.why.title": "Why Choose Us?",
+  "about.why.text": "We offer all the services sports stakeholders may need under one roof, supported by expert client and project managers with many years of industry experience, along with our domestic and international solution partners.",
+
+  "services.title": "Our Services",
+
+  "services.marketing.title": "Sports Marketing",
+  "services.marketing.short": "Branding, sponsorship, and revenue-enhancing solutions",
+  "services.marketing.modal.title": "Sports Marketing",
+  "services.marketing.modal.text": "This service includes activities aimed at increasing the revenues of sports stakeholders, improving their operations, expanding their fields of activity, and multiplying their points of contact and impact. <ul class='modal-list'> <li>Verbal, written, and visual communication coordination</li> <li>Media planning and management</li> <li>Interviews and productions</li> <li>Reputation and crisis management</li> <li>Press conferences and launches</li> </ul>",
+
+  "services.digital.title": "Digital Marketing",
+  "services.digital.short": "Web, social media, SEO, and new technologies",
+  "services.digital.modal.title": "Digital Marketing",
+  "services.digital.modal.text": "This service enables sports stakeholders to build their digital corporate identity, providing a more prestigious image and more effective engagement.<ul class='modal-list'><li>Website Development & Moderation</li><li>Social Media Management</li><li>SEO Management</li><li>NFT, Blockchain, and Metaverse Management</li></ul>",
+
+  "services.pr.title": "Communication / Public Relations / Press / Visibility",
+  "services.pr.short": "Strategic communication and media management that enhance awareness, trust, and reputation.",
+  "services.pr.modal.title": "Communication / Public Relations / Press / Visibility",
+  "services.pr.modal.text": "This service includes activities aimed at increasing the awareness, credibility, and reputation of sports stakeholders among their target audiences and fan communities.<ul class='modal-list'><li>Verbal, Written, and Visual Communication Coordination</li><li>Communication Representation</li><li>Media Planning</li><li>Interviews and Productions</li><li>Reputation Management</li><li>Crisis Management</li><li>Corporate Identity</li><li>Social Responsibility Projects</li><li>Launch Events</li><li>Press Conferences</li></ul>",
+
+  "services.public.title": "Public Affairs",
+  "services.public.short": "Sustainable, accurate, and effective relationship management with public institutions.",
+  "services.public.modal.title": "Public Affairs",
+  "services.public.modal.text": "This service covers activities for managing communication and relationships with public institutions and representatives to protect or advance the interests of sports stakeholders.<ul class='modal-list'><li>Lobbying Activities</li><li>Representation</li><li>Networking</li></ul>",
+
+  "services.career.title": "Career Management",
+  "services.career.short": "Long-term career planning and consultancy for athletes and sports professionals.",
+  "services.career.modal.title": "Career Management",
+  "services.career.modal.text": "This service includes activities aimed at enhancing the professional skills of athletes, coaches, and sports executives, as well as increasing their economic opportunities.<ul class='modal-list'><li>Mentorship Services</li><li>Analysis / Measurement / Evaluation Services</li><li>Certification, Licensing & Graduate Programs</li><li>Professional Training Programs</li><li>Coaching Education</li><li>Investment Consultancy</li></ul>",
+
+  "services.talent.title": "Talent Development",
+  "services.talent.short": "Comprehensive personal development programs for on-field and off-field skills.",
+  "services.talent.modal.title": "Talent Development",
+  "services.talent.modal.text": "This service covers sports, social, and cultural activities aimed at improving the on-field and off-field abilities of sports stakeholders.<ul class='modal-list'><li>Language Training</li><li>Fitness and Exercise Training</li><li>Nutrition Education</li><li>Physiotherapy Training</li><li>Psychology Training</li><li>Musical Instrument Training</li><li>Diction and Stage Training</li></ul>",
+
+  "services.education.title": "Professional Education Programs",
+  "services.education.short": "Specialized training solutions for sports industry professionals and candidates.",
+  "services.education.modal.title": "Professional Education Programs",
+  "services.education.modal.text": "This service includes educational programs designed to enhance the professional competencies of sports industry professionals and candidates.<ul class='modal-list'><li>Sports Nutritionist Training</li><li>Sports Psychology</li><li>Sports Law</li><li>Sports Management</li><li>Sports Marketing</li><li>Scouting and Analysis</li><li>Sports Medicine</li><li>Sports Physiotherapy</li></ul>",
+
+  "services.data.title": "Data and Technology",
+  "services.data.short": "Performance, efficiency, and decision support through data analysis and technology.",
+  "services.data.modal.title": "Data and Technology",
+  "services.data.modal.text": "This service includes measurement, evaluation, and recommendation activities aimed at increasing efficiency in the operations and services of sports stakeholders.<ul class='modal-list'><li>Data Analysis</li><li>Scouting</li><li>Wearable Technologies</li><li>Exercise and Training Technologies</li><li>Performance Tracking Assistants</li><li>Due Diligence Reporting</li></ul>",
+
+  "services.legal.title": "Agency and Legal Consultancy",
+  "services.legal.short": "Professional representation and consultancy in transfers, contracts, and legal processes.",
+  "services.legal.modal.title": "Agency & Legal Consultancy",
+  "services.legal.modal.text": "This service includes activities carried out to protect the legal rights and interests of sports stakeholders.<ul class='modal-list'><li>Transfers</li><li>Contracts</li><li>Disputes</li><li>Mediation</li></ul>",
+
+  "services.image.title": "Image Rights",
+  "services.image.short": "Protection and development of personal brand, image, and licensing rights.",
+  "services.image.modal.title": "Image Rights",
+  "services.image.modal.text": "This service includes activities carried out to protect and develop the personal, visual, and licensing rights of sports stakeholders.<ul class='modal-list'><li>Personal Branding</li><li>Image Rights Agreements</li><li>Media Agreements</li><li>Sponsorship Agreements</li></ul>",
+
+  "services.license.title": "Licensing Agreements",
+  "services.license.short": "Licensing solutions that transform brand and image rights into commercial value.",
+  "services.license.modal.title": "Licensing Agreements",
+  "services.license.modal.text": "This service includes activities aimed at converting the usage rights arising from personal, visual, and image rights of sports stakeholders into additional income.<ul class='modal-list'><li>Name & Brand Licensing</li><li>Sportswear Agreements</li><li>Visual and Audio Licensing for Digital Platforms</li><li>Broadcasting Rights</li><li>Figure, Toy, Card, etc. Licensing</li><li>FMCG Rights and Licensing</li></ul>",
+
+  "services.grant.title": "Project Grants",
+  "services.grant.short": "Project management for national and international funding and grant programs.",
+  "services.grant.modal.title": "Project Grants",
+  "services.grant.modal.text": "This service includes activities through which sports stakeholders can obtain financial, equipment, and human resource support from local, national, and international organizations.<ul class='modal-list'><li>Erasmus+ Sport</li><li>National Agencies</li><li>Development Agencies</li><li>KOSGEB Projects</li><li>University Projects</li><li>Association & Foundation Projects</li></ul>",
+
+  "contact.title": "Contact",
+  "contact.role": "CEO & Partner"
+}

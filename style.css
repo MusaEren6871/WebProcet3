@@ -176,6 +176,44 @@ p {
   font-size: 22px;
   margin-bottom: 10px;
 }
+/* ===== SPOROSFER SCROLLBAR ===== */
+.service-card::-webkit-scrollbar,
+.overlay-content .text-area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.service-card::-webkit-scrollbar-track,
+.overlay-content .text-area::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.04);
+  border-radius: 10px;
+}
+
+.service-card::-webkit-scrollbar-thumb,
+.overlay-content .text-area::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(255,78,205,0.8),
+    rgba(106, 95, 255, 0.8)
+  );
+  border-radius: 10px;
+}
+
+.service-card::-webkit-scrollbar-thumb:hover,
+.overlay-content .text-area::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ff4ecd,
+    #5f7cff
+  );
+}
+
+/* Firefox */
+.service-card,
+.overlay-content .text-area {
+  scrollbar-width: thin;
+  scrollbar-color: #5f7cff rgba(255,255,255,0.05);
+}
+
 
 /* CONTACT */
 .contact {
@@ -376,6 +414,45 @@ p {
   }
 }
 
+/* ===== LANGUAGE SWITCH ===== */
+.lang-switch {
+  position: fixed;
+  top: 26px;
+  right: 32px;
+  display: flex;
+  gap: 6px;
+  z-index: 1000;
+  background: rgba(255,255,255,0.06);
+  padding: 6px;
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.lang-switch button {
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.lang-switch button:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.12);
+}
+
+.lang-switch button.active {
+  background: linear-gradient(135deg, #ff4ecd, #5f7cff);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(95,124,255,.45);
+}
+
+
 /* =========================
    MOBILE (768px ve altı)
 ========================= */
@@ -445,7 +522,10 @@ p {
   .service-card h3 {
     font-size: 20px;
   }
-
+  .service-card::-webkit-scrollbar,
+  .overlay-content .text-area::-webkit-scrollbar {
+    width: 4px;
+  }
   /* OVERLAY */
   .overlay-content {
     max-width: 92%;
@@ -498,6 +578,11 @@ p {
 
   .contact p {
     font-size: 16px;
+  }
+  .lang-switch {
+    top: 18px;
+    right: 16px;
+    transform: scale(0.95);
   }
 }
 

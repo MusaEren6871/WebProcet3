@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -14,11 +14,19 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="lang-switch">
+      <button data-lang="tr" class="active">TR</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="de">DE</button>
+      <button data-lang="fr">FR</button>
+      <button data-lang="ar">AR</button>
+    </div>
+    
     <div class="hero-content">
-      <h1>SPOROSFER</h1>
-      <h1>SPORT AGENCY</h1>
-      <p>Spor paydaşlarına 360 derece hizmet sunan bir “Spor Ajansı”</p>
-      <a href="#services" class="btn-primary">Hizmetlerimiz</a>
+      <h1 data-i18n="hero.title1">SPOROSFER</h1>
+      <h1 data-i18n="hero.title2">SPORT AGENCY</h1>
+      <p data-i18n="hero.subtitle">Spor paydaşlarına 360 derece hizmet sunan bir “Spor Ajansı”</p>
+      <a href="#services" class="btn-primary" data-i18n="hero.cta">Hizmetlerimiz</a>
     </div>
 
     <!-- Grafik / görsel alan -->
@@ -35,8 +43,8 @@
 
     <!-- SOL -->
     <div>
-      <h2>Biz Kimiz?</h2>
-      <p>
+      <h2 data-i18n="about.who.title">Biz Kimiz?</h2>
+      <p data-i18n="about.who.text">
         Sporosfer Sport Agency, Spor Paydaşları’na
         360 derece bütünsel hizmet verebilen bir ‘Spor
         Ajansı’dır. Sporcuların, kulüplerin,
@@ -49,8 +57,8 @@
 
     <!-- SAĞ -->
     <div>
-      <h2>Neden Bizi Tercih Etmelisiniz?</h2>
-      <p>
+      <h2 data-i18n="about.why.title">Neden Bizi Tercih Etmelisiniz?</h2>
+      <p data-i18n="about.why.text">
         Spor paydaşlarının ihtiyaç duyabileceği tüm
         hizmetleri tek bir çatı altında; alanında uzman,
         uzun yıllara dayanan sektör deneyimine sahip
@@ -68,254 +76,116 @@
 
   <!-- HİZMETLER -->
   <section class="services" id="services">
-    <h2>Hizmetlerimiz</h2>
+    <h2 data-i18n="services.title">Hizmetlerimiz</h2>
 
     <div class="service-grid">
 
   <div class="service-card"
-       data-title="Spor Pazarlaması"
-       data-text="Spor paydaşlarının gelirlerini arttırmaya,
-        işleyişini geliştirmeyi, faaliyet alanlarını
-        genişletmeyi, temas ve etki noktalarını
-        çoğaltmaya yönelik çalışmaları içinde barındıran
-        hizmetimizdir.
-        <ul class='modal-list'>
-        <li>Sözlü, yazılı ve görsel iletişim koordinasyonu</li>
-        <li>Medya planlama ve yönetimi</li>
-        <li>Röportaj ve çekimler</li>
-        <li>İtibar ve kriz yönetimi</li>
-        <li>Basın toplantıları ve lansmanlar</li>
-        </ul>
-        "
+       data-i18n-title="services.marketing.modal.title"
+       data-i18n-text="services.marketing.modal.text"
        data-image="images/spor-pazarlama.png"
        data-img-height="500">
-    <h3>SPOR PAZARLAMASI</h3>
-    <p>Marka, sponsorluk ve gelir artırıcı çözümler</p>
+    <h3 data-i18n="services.marketing.title">SPOR PAZARLAMASI</h3>
+    <p data-i18n="services.marketing.short">Marka, sponsorluk ve gelir artırıcı çözümler</p>
   </div>
 
   <div class="service-card"
-       data-title="Dijital Pazarlama"
-       data-text="Spor paydaşlarının dijital kurumsal kimliklerini
-        inşa ederek; daha prestijli bir görünüm ve daha
-        etkili geri dönüşler elde etmelerini sağlayan
-        hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Sitesi İnşası & Moderasyonu </li>
-        <li> Sosyal Medya Moderasyonu </li>
-        <li> SEO Yönetimi </li>
-        <li> NFT, Blockchain, Metaverse Yönetimi </li>
-        </ul>
-        "
+       data-i18n-title="services.digital.modal.title"
+       data-i18n-text="services.digital.modal.text"
        data-image="images/dijital-pazarlama.png"
        data-img-height="500">
-    <h3>DİJİTAL PAZARLAMA</h3>
-    <p>Web, sosyal medya, SEO ve yeni teknolojiler</p>
+    <h3 data-i18n="services.digital.title">DİJİTAL PAZARLAMA</h3>
+    <p data-i18n="services.digital.short">Web, sosyal medya, SEO ve yeni teknolojiler</p>
   </div>
 
   <div class="service-card"
-       data-title="İletişim / Halkla İlişkiler / Basın / Görünürlük"
-       data-text="Spor paydaşlarının hedef kitleleri ve hayran
-        grupları tarafından bilinirliğini, güvenilirliğini ve
-        itibarını arttırmaya yönelik çalışmaların
-        bulunduğu hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Sözlü, Yazılı, Görsel İletişim Koordinasyonu </li>
-        <li> İletişim Temsiliyeti </li>
-        <li> Medya Planlama </li>
-        <li> Röportaj ve Çekimler </li>
-        <li> tibar Yönetimi </li>
-        <li> Kriz Yönetimi </li>
-        <li> Kurumsal Kimlik </li>
-        <li> Sosyal Sorumluluk Projeleri </li>
-        <li> Lansmanlar </li>
-        <li> Basın Toplantılar </li>
-        </ul>
-        "
+       data-i18n-title="services.pr.modal.title"
+       data-i18n-text="services.pr.modal.text"
        data-image="images/halkla-iliskiler.png"
-       data-img-height="250">
-    <h3>İLETİŞİM / HALKLA İLİŞKİLER / BASIN / GÖRÜNÜRLÜK</h3>
-    <p>Hedef kitle nezdinde bilinirliği, güveni ve itibarı artıran stratejik iletişim ve medya yönetimi.</p>
+       data-img-height="500">
+    <h3 data-i18n="services.pr.title">İLETİŞİM / HALKLA İLİŞKİLER / BASIN / GÖRÜNÜRLÜK</h3>
+    <p data-i18n="services.pr.short">Hedef kitle nezdinde bilinirliği, güveni ve itibarı artıran stratejik iletişim ve medya yönetimi.</p>
   </div>
 
   <div class="service-card"
-       data-title="Kamu İlişkileri"
-       data-text="Spor paydaşlarının menfaatlerini korumak veya
-        sağlamak için kamu kuruluşları & kamu
-        temsilcileri ile olan iletişimi ve ilişkileri yönetme
-        faaliyetlerini kapsayan hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Lobi Faaliyetleri </li>
-        <li> Temsiliyet </li>
-        <li> Networking </li>
-        </ul>
-        "
+       data-i18n-title="services.public.modal.title"
+       data-i18n-text="services.public.modal.text"
        data-image="images/kamu-iliskileri.png"
        data-img-height="500">
-    <h3>KAMU İLİŞKİLERİ</h3>
-    <p>Kamu kurumları ve temsilcileriyle sürdürülebilir, doğru ve etkili ilişki yönetimi.</p>
+    <h3 data-i18n="services.public.title">KAMU İLİŞKİLERİ</h3>
+    <p data-i18n="services.public.short">Kamu kurumları ve temsilcileriyle sürdürülebilir, doğru ve etkili ilişki yönetimi.</p>
   </div>
 
   <div class="service-card"
-       data-title="Kariyer Yönetimi"
-       data-text="Özellikle sporcu, antrenör ve spor yöneticilerinin
-        meslek yeteneklerini arttırmaya ve ekonomik
-        alternatiflerini çoğalmaya yönelik çalışmaların yer
-        aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Mentörlük Servisi </li>
-        <li> Analiz / Ölçüm / Değerlendirme Servis </li>
-        <li> Sertifika & Lisans & Yüksek Lisans Eğitimleri </li>
-        <li> Meslek Eğitimleri </li>
-        <li> Antrenör Eğitimleri </li>
-        <li> Yatırım Danışmanlığı </li>
-        </ul>
-        "
+       data-i18n-title="services.career.modal.title"
+       data-i18n-text="services.career.modal.text"
        data-image="images/kariyer-yonetimi.png"
-       data-img-height="420">
-    <h3>KARİYER YÖNETİMİ</h3>
-    <p>Sporcular ve spor profesyonelleri için uzun vadeli kariyer planlama ve danışmanlık.</p>
-  </div>
-
-  <div class="service-card"
-       data-title="Yetenek Gelişimi"
-       data-text="Spor paydaşlarının saha içi ve saha dışı
-        yeteneklerini artırmaya yönelik sportif, sosyal ve
-        kültürel çalışmaları kapsayan hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Dil Eğitimi </li>
-        <li> Fitness ve Egzersiz Eğitimi </li>
-        <li> Beslenme Eğitimi </li>
-        <li> Fizyoterapi Eğitimi </li>
-        <li> Psikoloji Eğitimi </li>
-        <li> Enstrüman Eğitimi </li>
-        <li> Diksiyon ve Sahne Eğitimi </li>
-        </ul>
-        "
-       data-image="images/yetenek-gelisimi.png"
-       data-img-height="390">
-    <h3>YETENEK GELİŞİMİ</h3>
-    <p>Saha içi ve saha dışı becerileri geliştirmeye yönelik çok yönlü kişisel gelişim programları.</p>
-  </div>
-
-  <div class="service-card"
-       data-title="Mesleki Eğitim Programları"
-       data-text="Spor endüstrisi çalışanları ve adaylarının mesleki
-        yeterliliklerini artırmalarına yönelik eğitim
-        çalışmalarını içeren hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Sporcu Diyetisyenliği </li>
-        <li> Spor Psikolojisi </li>
-        <li> Spor Hukuku </li>
-        <li> Spor Yöneticiliği </li>
-        <li> Spor Pazarlaması </li>
-        <li> Scout ve Analist </li>
-        <li> Spor Hekimliği </li>
-        <li> Sporcu Fizyoterapistliği </li>
-        </ul>
-        "
-       data-image="images/mesleki-egitim.png"
-       data-img-height="350">
-    <h3>MESLEKİ EĞİTİM PROGRAMLARI</h3>
-    <p>Spor endüstrisi çalışanları ve adayları için uzmanlık odaklı eğitim çözümleri.</p>
-  </div>
-
-  <div class="service-card"
-       data-title="Data ve Teknoloji"
-       data-text="Spor paydaşlarının faaliyet gösterdikleri hizmet /
-        çalışmalarda verimliliklerini arttırmaya yönelik
-        ölçümleme, değerlendirme ve öneri getirme
-        çalışmalarının yer aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Veri Analizi </li>
-        <li> Scouting </li>
-        <li> Giyilebilir Teknolojiler </li>
-        <li> Egzersiz ve Antrenman Teknolojileri </li>
-        <li> Performans Takip Asistanları </li>
-        <li> Due Diligence Raporlaması </li>
-        </ul>
-        "
-       data-image="images/data-teknoloji.png"
-       data-img-height="420">
-    <h3>DATA VE TEKNOLOJİ</h3>
-    <p>Veri analizi ve teknolojik çözümlerle performans, verimlilik ve karar desteği.</p>
-  </div>
-
-  <div class="service-card"
-       data-title="Menajerlik & Hukuk Danışmanlığı"
-       data-text="Spor paydaşlarının hukuksal hak ve menfaatlerini
-        korumak için gerçekleştirdiğimiz çalışmaların yer
-        aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Transfer </li>
-        <li> Sözleşme </li>
-        <li> İhtilaflar </li>
-        <li> Ara Buluculuk </li>
-        </ul>
-        "
-       data-image="images/hukuk-danismanligi.png"
        data-img-height="500">
-    <h3>MENAJERLİK & HUKUK DANIŞMANLIĞI</h3>
-    <p>Transfer, sözleşme ve hukuki süreçlerde profesyonel temsil ve danışmanlık.</p>
+    <h3 data-i18n="services.career.title">KARİYER YÖNETİMİ</h3>
+    <p data-i18n="services.career.short">Sporcular ve spor profesyonelleri için uzun vadeli kariyer planlama ve danışmanlık.</p>
   </div>
 
   <div class="service-card"
-       data-title="İmaj Hakları"
-       data-text="Spor paydaşlarının özlük, görünüm ve lisans
-        haklarını korumak ve geliştirmek adına
-        yürüttüğümüz çalışmaların yer aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Kişisel Marka </li>
-        <li> İmaj Hakları Sözleşmeleri </li>
-        <li> Medya Anlaşmaları </li>
-        <li> Sponsorluk Anlaşmaları </li>
-        </ul>
-        "
+       data-i18n-title= "services.talent.modal.title"
+       data-i18n-text= "services.talent.modal.text"
+       data-image="images/yetenek-gelisimi.png"
+       data-img-height="500">
+    <h3 data-i18n="services.talent.title">YETENEK GELİŞİMİ</h3>
+    <p data-i18n="services.talent.short">Saha içi ve saha dışı becerileri geliştirmeye yönelik çok yönlü kişisel gelişim programları.</p>
+  </div>
+
+  <div class="service-card"
+       data-i18n-title="services.education.modal.title"
+       data-i18n-text="services.education.modal.text"
+       data-image="images/mesleki-egitim.png"
+       data-img-height="500">
+    <h3 data-i18n="services.education.title">MESLEKİ EĞİTİM PROGRAMLARI</h3>
+    <p data-i18n="services.education.short">Spor endüstrisi çalışanları ve adayları için uzmanlık odaklı eğitim çözümleri.</p>
+  </div>
+
+  <div class="service-card"
+       data-i18n-title="services.data.modal.title"
+       data-i18n-text="services.data.modal.text"
+       data-i18n-image="images/data-teknoloji.png"
+       data-i18n-img-height="500">
+    <h3 data-i18n="services.data.title">DATA VE TEKNOLOJİ</h3>
+    <p data-i18n="services.data.short">Veri analizi ve teknolojik çözümlerle performans, verimlilik ve karar desteği.</p>
+  </div>
+
+  <div class="service-card"
+       data-i18n-title="services.legal.modal.title"
+       data-i18n-text="services.legal.modal.text"
+       data-i18n-image="images/hukuk-danismanligi.png"
+       data-i18n-img-height="500">
+    <h3 data-i18n="services.legal.title">MENAJERLİK & HUKUK DANIŞMANLIĞI</h3>
+    <p data-i18n="services.legal.short">Transfer, sözleşme ve hukuki süreçlerde profesyonel temsil ve danışmanlık.</p>
+  </div>
+
+  <div class="service-card"
+       data-i18n-title="services.image.modal.title"
+       data-i18n-text="services.image.modal.text"
        data-image="images/imaj-haklari.png"
        data-img-height="500">
-    <h3>İMAJ HAKLARI</h3>
-    <p>Kişisel marka, görünüm ve lisans haklarının korunması ve geliştirilmesi.</p>
+    <h3 data-i18n="services.image.title">İMAJ HAKLARI</h3>
+    <p data-i18n="services.image.short">Kişisel marka, görünüm ve lisans haklarının korunması ve geliştirilmesi.</p>
   </div>
 
   <div class="service-card"
-       data-title="Lisans Anlaşmaları"
-       data-text="Spor paydaşlarının özlük, görünüm ve imaj
-        haklarından doğan kullanım kaynaklarını ek
-        gelirlere dönüştürmek için yürüttüğümüz
-        çalışmaların yer aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> İsim & Marka Lisansı </li>
-        <li> Spor Giyim Anlaşmaları </li>
-        <li> Digital Platformlar İçin Görsel ve İşitsel Lisanslama </li>
-        <li> Yayın Hakları </li>
-        <li> Figür & Oyuncak & Kart vs Lisanslaması </li>
-        <li> FMCG Hakları ve Lisanslaması </li>
-        </ul>
-        "
+       data-i18n-title="services.license.modal.title"
+       data-i18n-text="services.license.modal.text"
        data-image="images/lisans-anlasmalari.png"
-       data-img-height="420">
-    <h3>LİSANS ANLAŞMALARI</h3>
-    <p>Marka, isim ve görsel hakların ticari değere dönüştürüldüğü lisans çözümleri.</p>
+       data-img-height="500">
+    <h3 data-i18n="services.license.title">LİSANS ANLAŞMALARI</h3>
+    <p data-i18n="services.license.short">Marka, isim ve görsel hakların ticari değere dönüştürüldüğü lisans çözümleri.</p>
   </div>
 
   <div class="service-card"
-       data-title="Proje Hibeleri"
-       data-text="Spor Paydaşlarının yürütecekleri faaliyetlerde
-        Yerel, Ulusal ve Uluslararası örgütlerden finansal,
-        ekipman ve insan kaynağı desteği elde edeceği
-        çalışmaların yer aldığı hizmetimizdir.
-        <ul class='modal-list'>
-        <li> Erasmus+ Sport </li>
-        <li> Ulusal Ajans </li>
-        <li> Kalkınma Ajansları </li>
-        <li> KOSGEB Projeleri </li>
-        <li> Üniversite Projeleri </li>
-        <li> Dernek & Vakıf Projeleri </li>
-        </ul>
-        "
+       data-i18n-title="services.grant.modal.title"
+       data-i18n-text="services.grant.modal.text"
        data-image="images/proje-hibeleri.png"
-       data-img-height="410">
-    <h3>PROJE HİBELERİ</h3>
-    <p>Ulusal ve uluslararası fon, hibe ve destek programlarına yönelik proje yönetimi.</p>
+       data-img-height="500">
+    <h3 data-i18n="services.grant.title">PROJE HİBELERİ</h3>
+    <p data-i18n="services.grant.short">Ulusal ve uluslararası fon, hibe ve destek programlarına yönelik proje yönetimi.</p>
   </div>
 
 </div>
@@ -324,10 +194,10 @@
 
   <!-- İLETİŞİM -->
   <section class="contact" id="contact">
-    <h2>İletişim</h2>
+    <h2 data-i18n="contact.title">İletişim</h2>
     <p>+90 554 818 75 89</p>
     <p>info@sporosfer.com</p>
-    <h3>CEO & Partner</h3>
+    <h3 data-i18n="contact.role">CEO & Partner</h3>
     <h4>Türker Özdil</h4>
 
   </section>

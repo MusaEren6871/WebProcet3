@@ -17,19 +17,21 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentIndex = 0;
 
   function openModal(index) {
-  const card = cards[index];
+    const card = cards[index];
 
-  overlayTitle.textContent = card.dataset.title;
-  overlayText.innerHTML = card.dataset.text;
-  overlayImage.src = card.dataset.image;
+    const titleKey = card.dataset.i18nTitle;
+    const textKey  = card.dataset.i18nText;
 
-  // 👇 Burası asıl olay
-  overlayImage.style.height = card.dataset.imgHeight
-    ? card.dataset.imgHeight + "px"
-    : "220px"; // default
+    overlayTitle.innerHTML = translations[titleKey] || "";
+    overlayText.innerHTML  = translations[textKey] || "";
+    overlayImage.src = card.dataset.image;
 
-  currentIndex = index;
-  overlay.classList.add('active');
+    overlayImage.style.height = card.dataset.imgHeight
+      ? card.dataset.imgHeight + "px"
+      : "220px";
+
+    currentIndex = index;
+    overlay.classList.add("active");
   }
 
   cards.forEach((card, index) => {
@@ -53,5 +55,43 @@ document.addEventListener("DOMContentLoaded", () => {
   overlay.addEventListener('click', e => {
     if (e.target === overlay) overlay.classList.remove('active');
   });
+
+  let currentLang = "tr";
+  let translations = {};
+
+  async function loadLanguage(lang) {
+    const res = await fetch(`lang/${lang}.json`);
+    translations = await res.json();
+
+    // Normal metinler
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.dataset.i18n;
+      if (translations[key]) {
+        el.innerHTML = translations[key];
+      }
+    });
+
+    // Dil & yön
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+    // Active button
+    document.querySelectorAll(".lang-switch button").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.lang === lang);
+    });
+
+    currentLang = lang;
+  }
+
+  // buton click
+  document.querySelectorAll(".lang-switch button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      loadLanguage(btn.dataset.lang);
+    });
+  });
+
+  // ilk yükleme
+  loadLanguage("tr");
+
 
 });

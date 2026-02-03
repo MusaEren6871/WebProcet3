@@ -1,0 +1,77 @@
+{
+  "hero.title1": "SPOROSFER",
+  "hero.title2": "SPORTS AGENCY",
+  "hero.subtitle": "Une agence sportive offrant des services à 360° aux acteurs du sport",
+  "hero.cta": "Nos Services",
+
+  "about.who.title": "Qui sommes-nous ?",
+  "about.who.text": "Sporosfer Sports Agency est une agence sportive qui propose des services globaux à 360 degrés aux acteurs du sport. Elle offre des solutions entièrement personnalisées aux athlètes, clubs, fédérations, dirigeants, personnel administratif, professionnels du secteur et étudiants.",
+
+  "about.why.title": "Pourquoi nous choisir ?",
+  "about.why.text": "Nous proposons sous un même toit l’ensemble des services dont les acteurs du sport peuvent avoir besoin, grâce à des gestionnaires de clients et de projets experts, dotés de nombreuses années d’expérience sectorielle, ainsi qu’à nos partenaires de solutions nationaux et internationaux.",
+
+  "services.title": "Nos Services",
+
+  "services.marketing.title": "Marketing Sportif",
+  "services.marketing.short": "Solutions de marque, de sponsoring et d’augmentation des revenus",
+  "services.marketing.modal.title": "Marketing Sportif",
+  "services.marketing.modal.text": "Ce service regroupe des activités visant à augmenter les revenus des acteurs du sport, à améliorer leur fonctionnement, à élargir leurs domaines d’activité et à multiplier leurs points de contact et d’impact. <ul class='modal-list'> <li>Coordination de la communication orale, écrite et visuelle</li> <li>Planification et gestion des médias</li> <li>Interviews et productions</li> <li>Gestion de la réputation et des crises</li> <li>Conférences de presse et lancements</li> </ul>",
+
+  "services.digital.title": "Marketing Digital",
+  "services.digital.short": "Web, réseaux sociaux, SEO et nouvelles technologies",
+  "services.digital.modal.title": "Marketing Digital",
+  "services.digital.modal.text": "Ce service permet aux acteurs du sport de construire leur identité institutionnelle digitale, leur offrant une image plus prestigieuse et des interactions plus efficaces.<ul class='modal-list'><li>Création & gestion de sites web</li><li>Gestion des réseaux sociaux</li><li>Gestion du SEO</li><li>Gestion NFT, Blockchain et Metaverse</li></ul>",
+
+  "services.pr.title": "Communication / Relations Publiques / Presse / Visibilité",
+  "services.pr.short": "Communication stratégique et gestion des médias pour renforcer la notoriété, la confiance et la réputation.",
+  "services.pr.modal.title": "Communication / Relations Publiques / Presse / Visibilité",
+  "services.pr.modal.text": "Ce service comprend des actions visant à accroître la notoriété, la crédibilité et la réputation des acteurs du sport auprès de leurs publics cibles et communautés de fans.<ul class='modal-list'><li>Coordination de la communication orale, écrite et visuelle</li><li>Représentation en communication</li><li>Planification média</li><li>Interviews et productions</li><li>Gestion de la réputation</li><li>Gestion de crise</li><li>Identité visuelle et institutionnelle</li><li>Projets de responsabilité sociale</li><li>Événements de lancement</li><li>Conférences de presse</li></ul>",
+
+  "services.public.title": "Affaires Publiques",
+  "services.public.short": "Gestion durable, précise et efficace des relations avec les institutions publiques.",
+  "services.public.modal.title": "Affaires Publiques",
+  "services.public.modal.text": "Ce service couvre les activités de gestion de la communication et des relations avec les institutions publiques et leurs représentants afin de protéger ou de promouvoir les intérêts des acteurs du sport.<ul class='modal-list'><li>Activités de lobbying</li><li>Représentation</li><li>Networking</li></ul>",
+
+  "services.career.title": "Gestion de Carrière",
+  "services.career.short": "Planification de carrière à long terme et conseil pour les athlètes et professionnels du sport.",
+  "services.career.modal.title": "Gestion de Carrière",
+  "services.career.modal.text": "Ce service comprend des actions visant à renforcer les compétences professionnelles des athlètes, entraîneurs et dirigeants sportifs, ainsi qu’à élargir leurs opportunités économiques.<ul class='modal-list'><li>Services de mentorat</li><li>Services d’analyse, de mesure et d’évaluation</li><li>Programmes de certification, de licence et de master</li><li>Formations professionnelles</li><li>Formations d’entraîneurs</li><li>Conseil en investissement</li></ul>",
+
+  "services.talent.title": "Développement des Talents",
+  "services.talent.short": "Programmes complets de développement personnel sur et en dehors du terrain.",
+  "services.talent.modal.title": "Développement des Talents",
+  "services.talent.modal.text": "Ce service couvre des activités sportives, sociales et culturelles visant à améliorer les compétences des acteurs du sport sur et en dehors du terrain.<ul class='modal-list'><li>Formation linguistique</li><li>Entraînement physique et fitness</li><li>Éducation nutritionnelle</li><li>Formation en physiothérapie</li><li>Formation en psychologie</li><li>Cours d’instruments de musique</li><li>Formation à la diction et à la prise de parole</li></ul>",
+
+  "services.education.title": "Programmes de Formation Professionnelle",
+  "services.education.short": "Solutions de formation spécialisées pour les professionnels et futurs acteurs de l’industrie du sport.",
+  "services.education.modal.title": "Programmes de Formation Professionnelle",
+  "services.education.modal.text": "Ce service comprend des programmes de formation visant à renforcer les compétences professionnelles des acteurs et candidats de l’industrie du sport.<ul class='modal-list'><li>Nutrition sportive</li><li>Psychologie du sport</li><li>Droit du sport</li><li>Management du sport</li><li>Marketing sportif</li><li>Scouting et analyse</li><li>Médecine du sport</li><li>Physiothérapie du sport</li></ul>",
+
+  "services.data.title": "Données et Technologie",
+  "services.data.short": "Performance, efficacité et aide à la décision grâce à l’analyse des données et à la technologie.",
+  "services.data.modal.title": "Données et Technologie",
+  "services.data.modal.text": "Ce service comprend des activités de mesure, d’évaluation et de recommandation visant à améliorer l’efficacité des services et opérations des acteurs du sport.<ul class='modal-list'><li>Analyse de données</li><li>Scouting</li><li>Technologies portables</li><li>Technologies d’entraînement et d’exercice</li><li>Assistants de suivi de performance</li><li>Rapports de due diligence</li></ul>",
+
+  "services.legal.title": "Gestion et Conseil Juridique",
+  "services.legal.short": "Représentation professionnelle et conseil dans les transferts, contrats et procédures juridiques.",
+  "services.legal.modal.title": "Gestion & Conseil Juridique",
+  "services.legal.modal.text": "Ce service comprend des actions menées pour protéger les droits et intérêts juridiques des acteurs du sport.<ul class='modal-list'><li>Transferts</li><li>Contrats</li><li>Litiges</li><li>Médiation</li></ul>",
+
+  "services.image.title": "Droits à l’Image",
+  "services.image.short": "Protection et développement de la marque personnelle, de l’image et des droits de licence.",
+  "services.image.modal.title": "Droits à l’Image",
+  "services.image.modal.text": "Ce service comprend des actions menées pour protéger et développer les droits personnels, visuels et de licence des acteurs du sport.<ul class='modal-list'><li>Personal Branding</li><li>Contrats de droits à l’image</li><li>Accords médiatiques</li><li>Accords de sponsoring</li></ul>",
+
+  "services.license.title": "Accords de Licence",
+  "services.license.short": "Solutions de licence transformant les droits de marque et d’image en valeur commerciale.",
+  "services.license.modal.title": "Accords de Licence",
+  "services.license.modal.text": "Ce service comprend des actions visant à transformer les droits d’utilisation issus des droits personnels, visuels et d’image des acteurs du sport en revenus supplémentaires.<ul class='modal-list'><li>Licences de nom et de marque</li><li>Accords de vêtements sportifs</li><li>Licences visuelles et audiovisuelles pour plateformes numériques</li><li>Droits de diffusion</li><li>Licences de figurines, jouets, cartes, etc.</li><li>Droits FMCG et licences</li></ul>",
+
+  "services.grant.title": "Subventions de Projets",
+  "services.grant.short": "Gestion de projets pour les programmes de financement et de subvention nationaux et internationaux.",
+  "services.grant.modal.title": "Subventions de Projets",
+  "services.grant.modal.text": "Ce service comprend des actions permettant aux acteurs du sport d’obtenir un soutien financier, matériel et humain de la part d’organisations locales, nationales et internationales.<ul class='modal-list'><li>Erasmus+ Sport</li><li>Agences nationales</li><li>Agences de développement</li><li>Projets KOSGEB</li><li>Projets universitaires</li><li>Projets d’associations et de fondations</li></ul>",
+
+  "contact.title": "Contact",
+  "contact.role": "CEO & Partner"
+}
